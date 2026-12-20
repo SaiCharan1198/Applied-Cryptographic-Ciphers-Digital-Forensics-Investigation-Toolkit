@@ -68,14 +68,7 @@ flowchart TD
 
 ```text
 ├── README.md                                                       # Master technical documentation
-├── Cryptography & Digital Forensics.pdf                            # Full comprehensive 70% major engineering report
-├── ciphers/                                                        # Cryptographic algorithms & test harnesses
-│   ├── symmetric_ciphers.py                                        # AES-256 GCM & CBC encryption modules
-│   ├── asymmetric_rsa.py                                           # RSA key generation, signing & verification
-│   └── hashing_integrity.py                                        # HMAC and SHA-256 verification utilities
-└── forensics/                                                      # Forensic triage & extraction scripts
-    ├── artifact_timeline_extractor.py                              # Event log & prefetch timeline parser
-    └── memory_dump_analyzer.sh                                     # Automated volatile triage wrapper
+└── Cryptography & Digital Forensics.pdf                            # Full comprehensive 70% major engineering report
 ```
 
 ---
