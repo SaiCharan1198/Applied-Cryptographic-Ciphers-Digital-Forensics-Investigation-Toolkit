@@ -5,7 +5,7 @@
 [![Forensics](https://img.shields.io/badge/Forensics-FTK%20%7C%20Volatility%20%7C%20Autopsy-green)](#2-digital-forensics-investigation--artifact-acquisition)
 [![Standard](https://img.shields.io/badge/Compliance-ISO%2F%20IEC%2027037%20Chain%20of%20Custody-orange)](#3-evidentiary-integrity--chain-of-custody)
 
-A comprehensive applied cybersecurity engineering toolkit and empirical investigation report covering **modern & classical cryptographic ciphers**, **cryptanalysis**, **digital forensics memory/disk image acquisition**, and **evidentiary artifact reconstruction** adhering to ISO/IEC 27037 digital evidence standards.
+A comprehensive applied cybersecurity engineering investigation report covering **modern & classical cryptographic ciphers**, **cryptanalysis**, **digital forensics memory/disk image acquisition**, and **evidentiary artifact reconstruction** adhering to ISO/IEC 27037 digital evidence standards.
 
 ---
 
@@ -25,8 +25,8 @@ A comprehensive applied cybersecurity engineering toolkit and empirical investig
 
 ```mermaid
 flowchart TD
-    A[Digital Incident / Target Endpoint] --> B[Live Volatile Memory Acquisition (RAM Dump)]
-    A --> C[Bit-Stream Physical Disk Imaging (Raw / E01)]
+    A[Digital Incident / Target Endpoint] --> B[Live Volatile Memory Acquisition: RAM Dump]
+    A --> C[Bit-Stream Physical Disk Imaging: Raw / E01]
     
     subgraph EvidenceIntegrity["Forensic Integrity Verification"]
         B & C --> D[Generate Cryptographic Hashes: MD5 & SHA-256]
@@ -37,12 +37,11 @@ flowchart TD
         E --> F[Memory Analysis: Injected DLLs, Rogue Processes & Sockets]
         E --> G[File System Analysis: MFT, USN Journal & Inode Structures]
         E --> H[Operating System Artifacts: Registry Hives, Prefetch, Shimcache]
-        E --> I[Network Packet PCAP: Command & Control (C2) Exfiltration]
+        E --> I[Network Packet PCAP: Command & Control Exfiltration]
     end
     
     F & G & H & I --> J[Evidentiary Correlation & Incident Timeline]
     J --> K[Executive Incident Response & Forensic Report]
-```
 
 ---
 
