@@ -25,23 +25,24 @@ A comprehensive applied cybersecurity engineering investigation report covering 
 
 ```mermaid
 flowchart TD
-    A[Digital Incident / Target Endpoint] --> B[Live Volatile Memory Acquisition: RAM Dump]
-    A --> C[Bit-Stream Physical Disk Imaging: Raw / E01]
+    A["Digital Incident / Target Endpoint"] --> B["Live Volatile Memory Acquisition (RAM Dump)"]
+    A --> C["Bit-Stream Physical Disk Imaging (Raw / E01)"]
     
     subgraph EvidenceIntegrity["Forensic Integrity Verification"]
-        B & C --> D[Generate Cryptographic Hashes: MD5 & SHA-256]
-        D --> E[Immutable Chain of Custody Log Entry]
+        B & C --> D["Generate Cryptographic Hashes: MD5 & SHA-256"]
+        D --> E["Immutable Chain of Custody Log Entry"]
     end
     
     subgraph ArtifactAnalysis["Deep Forensic Investigation & Reconstruction"]
-        E --> F[Memory Analysis: Injected DLLs, Rogue Processes & Sockets]
-        E --> G[File System Analysis: MFT, USN Journal & Inode Structures]
-        E --> H[Operating System Artifacts: Registry Hives, Prefetch, Shimcache]
-        E --> I[Network Packet PCAP: Command & Control Exfiltration]
+        E --> F["Memory Analysis: Injected DLLs, Rogue Processes & Sockets"]
+        E --> G["File System Analysis: MFT, USN Journal & Inode Structures"]
+        E --> H["Operating System Artifacts: Registry Hives, Prefetch, Shimcache"]
+        E --> I["Network Packet PCAP: Command & Control Exfiltration"]
     end
     
-    F & G & H & I --> J[Evidentiary Correlation & Incident Timeline]
-    J --> K[Executive Incident Response & Forensic Report]
+    F & G & H & I --> J["Evidentiary Correlation & Incident Timeline"]
+    J --> K["Executive Incident Response & Forensic Report"]
+```
 
 ---
 
